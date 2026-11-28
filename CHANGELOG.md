@@ -4,11 +4,31 @@ Changes
 Next
 ----
 
+Version 2.11.0
+--------------
+
+- Upgrade the lib `onelogin/php-saml` to 4.6, which fixes bugs and brings a better support of SAML
+- Better compatibility with PHP 8.4 and 8.5
+- New requirements: PHP 8.2 minimum and Jelix 1.8 minimum.
+
+
+Version 2.10.1
+--------------
+
+- fix(saml) PHP notice about dbProfile when this config param does not exist
+
+Version 2.10.0
+---------------
+
 - enhancement: new button to load a metadata file in the SAML IDP configuration page
 - enhancement: possiblity to see the SAML login log in the admin page
 - simplification of the admin page to set attributes mapping: there is now a single input field to set the login
   attribute mapping. 
   In the configuration: the `__login` parameter from the `[saml:attributes-mapping]` section is not used anymore.
+- new possibility to send a notification to the administrator when an account is automatically created during
+  an SAML authentication. New configuration parameters: `isApplicationSupportingNotification` and
+ `notificationOnAccountCreation`
+
 
 Version 2.9.0
 -------------

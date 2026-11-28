@@ -42,3 +42,7 @@ jelix/identity/emailaddress=mail
 
 [saml]
 automaticAccountCreation=on
+
+isApplicationSupportingNotification=on
+notificationOnAccountCreation=on
+
